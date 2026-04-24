@@ -1,0 +1,33 @@
+Created first react app
+
+Can be created using npm or npx(node package executor)
+
+command:
+    npm install -g create-react-app (installs create-react-app globally)
+
+    npx create-react-app my-app (creates my-app w/o any installation )
+
+        Modern docs use this.
+        Always uses updated dependencies
+
+
+Folder Structure
+
+We will mostly use src and public folder.
+
+src will have component probs and states.
+
+Run :
+ npm start
+
+
+ JSX
+
+ Components of react are of two types:
+
+            Class based component
+            Function based component (popular nowadays)
+ App.js has JSX (html + js)
+ can return only one element
+ if want to return multiple element then use JSX fragment(<>.....</>)
+ babel compiles JSX

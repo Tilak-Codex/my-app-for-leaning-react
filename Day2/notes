@@ -1,0 +1,49 @@
+bode_modules/
+
+node_modules/ is ignored while sending the react directory to someone else
+
+because al the dependencies are already listed in packages.json
+
+git will automatically ignore..
+
+but when manually transmitted it should be deleted manually
+
+people can easily install node_module file using npm install
+
+BOOTSTRAP
+
+framework of css
+
+used to create UI compomnets easily (copy-paste)
+
+interactionn comes in default
+
+USING BOOTSTRAP
+
+copy cdn of bootstap css and js from its website inside public/index.html
+  
+  css- inside head
+
+  js- body closing body tag
+
+
+Replace class= with className=
+
+href="#" href="/"
+
+if tag does not have closing tag close it like:
+
+    <li><hr className="dropdown-divider" /></li>
+
+
+named export and default export
+
+creating props in nav bar (my-app day1)
+  props should be read only (that's why we pass props to Navbar)
+
+Default probs are not reliable
+
+
+Dark mode code in ToggleMode.js and Navbar.js
+
+Adding Alert component

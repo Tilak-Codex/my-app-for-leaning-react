@@ -1,0 +1,30 @@
+React Router
+
+                          WEBSITE
+
+                          HEADER
+
+                          CONENT
+                            -SIDE PANEL
+                            -BODY
+
+                          FOOTER
+            
+In  this  website, we dont have to load HEADER, FOOTER, SIDE PANEL every time the user requests for tab switch or clicks on the conent...
+
+so, we have to change only BODY
+
+react router does this for the client... saving server bandwidth and client time...
+
+INSTALLING REACT ROUTER
+
+    npm install react router-dom
+
+
+HOSTING
+
+run npm run biuld 
+
+  TO create build that ptovides build folder conataning files to be hosted.
+
+USE vercel rather than giithub pages ( we have to use HashRouting then only it will work proeprly in guthub pages)
