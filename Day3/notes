@@ -28,3 +28,89 @@ run npm run biuld
   TO create build that ptovides build folder conataning files to be hosted.
 
 USE vercel rather than giithub pages ( we have to use HashRouting then only it will work proeprly in guthub pages)
+
+STEP: 0 (create react app)
+
+npx create-react-app my-app
+cd my-app
+npm start
+
+STEP: 1 (Test build locally (VERY IMPORTANT))
+
+npm run build
+
+STEP 2: Prepare your project
+
+Ensure package.json has scripts:{....start,build...}
+
+STEP 3: Push to GitHub
+
+STEP 4: Deploy on Vercel
+
+Go to https://vercel.com
+Login using GitHub
+Click "Add New Project"
+Select your repo
+Click Import
+
+Configure (important but easy)
+
+Vercel usually auto-detects, but verify:
+
+Framework: Create React App
+Build Command:
+  npm run build
+
+Output Directory:
+  build
+
+STEP 7: Future updates (super easy)
+
+Whenever you change code:
+
+git add .
+git commit -m "update"
+git push
+
+
+Erros that u can encounter:
+
+Command "react-scripts build" exited with 127
+
+means Vercel cannot find react-scripts in your project
+
+So something is wrong/missing in your setup, not Vercel itself.
+
+Run this in your project folder:
+
+npm install react-scripts
+
+
+
+
+Root Problem
+
+You are using:
+
+"react": "^19.2.5"
+"react-dom": "^19.2.5"
+
+with:
+
+"react-scripts": "^5.0.1"
+
+This combination is not compatible
+
+Downgrade React to v18
+
+Run this:
+
+npm install react@18 react-dom@18
+
+Clean reinstall (important)
+
+Remove-Item -Recurse -Force node_modules
+Remove-Item -Force package-lock.json
+
+npm install
+npm run build
