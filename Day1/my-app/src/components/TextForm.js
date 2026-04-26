@@ -28,7 +28,7 @@ export default function TextForm(props) {
 <div className="container">
  <h1>Your text Summary</h1>
  <p>You have enterted {text.length} letters</p>
- <p>You have enterted {text.split(" ").length} words</p>
+ <p>You have enterted {text.split(" ").filter(element=>{return element.length!==0}).length} words</p>
  <p>Fun Fact:</p>
  <p>You can read the above sentence in {0.008 * text.split(" ").length} Minutes</p>
 </div>

@@ -30,9 +30,9 @@ export default function Navbar(props) {
         </li>
         
       </ul>
-       <div class="form-check form-switch">
-  <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault" onChange={toggleMode} checked={mode==="dark"}/>
-  <label class="form-check-label" for="switchCheckDefault">Swtich to {mode==="dark"?"light" : "dark"} </label>
+       <div className="form-check form-switch">
+  <input className="form-check-input" type="checkbox" role="switch" id="switchCheckDefault" onChange={toggleMode} checked={mode==="dark"}/>
+  <label className="form-check-label" htmlFor="switchCheckDefault">Swtich to {mode==="dark"?"light" : "dark"} </label>
 </div>
     </div>
   </div>
